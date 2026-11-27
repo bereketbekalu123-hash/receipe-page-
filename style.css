@@ -33,7 +33,6 @@ body{
   min-height: 100Vh;
   max-width: 100vw;
   font-weight:400;
-  font-size: 1rem;
   line-height: 1.3rem;
 }
 h1,h2{
@@ -72,7 +71,7 @@ main{
 
 }
 .main__title{
-  font-family: "young-serif";
+  font-family: "young-serif,sans-serif";
   font-weight:400;
 }
 .main__text{
@@ -134,7 +133,7 @@ border-bottom: 1px solid hsl(30, 18%, 87%)
   .attribution a { color: hsl(228, 45%, 44%); }
 
 /* media quries  */
-@media (max-width:400px){
+@media (max-width:25rem){
   .hero{
     width:100vw;
   }
